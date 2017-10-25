@@ -8,8 +8,10 @@ Sovelluksessa on pieni yhden taulun MySQL-tietokanta, johon käyttäjien kirjoit
 
 Lue Vieraskirjaa
 
-https://raw.githubusercontent.com/vilturt/Vieraskirja-sovellus/master/lue1.png
+![](https://raw.githubusercontent.com/vilturt/Vieraskirja-sovellus/master/lue1.png)
 
 Kirjoita viesti
 
-https://raw.githubusercontent.com/vilturt/Vieraskirja-sovellus/master/kirjoita1.png
+![]( https://raw.githubusercontent.com/vilturt/Vieraskirja-sovellus/master/kirjoita1.png)
+
+Sovellusta ohjelmoidessa käytin NetBeans-kehitysympäristöä sekä LAMP-ohjelmakokoelmaa. Ajoin siis sivustoa paikallisesti Linux Ubuntulla.
